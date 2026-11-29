@@ -1,33 +1,62 @@
-# Build-and-Deploy-Ecommerce-Website-With-HTML-CSS-JavaScript
+# Yaswanth Infotech — Build & Deploy Responsive Ecommerce Website
 
-[<img alt="Build-and-Deploy-Ecommerce-Website-With-HTML-CSS-JavaScript" width="100%" src="https://github.com/tech2etc/Youtube-Tutorials/blob/main/Build%20and%20Deploy%20Ecommerce%20Website%20With%20HTML%20CSS%20JavaScript%20Full%20Responsive%20Ecommerce%20Course%20FREE.PNG?raw=true" />](https://youtu.be/P8YuWEkTeuE/)
+A responsive, multi-page ecommerce website built with **HTML, CSS and JavaScript**. It was adapted by **Yaswanth Infotech** from a free beginner video course, and is used for learning and practice.
 
-## About this course
-LEARN HOW TO BUILD AND DEPLOY FULL RESPONSIVE ECOMMERCE WEBSITE USING HTML CSS & JAVASCRIPT. This is a free HTML CSS Course. And in this course we will learn how to build and deploy a full multipage ecommerce website completely from scratch step by step. Will Create from responsive navbar using html CSS JavaScript to responsive footer in one video.
+## Pages
 
-## Why This Course?
-- Responsive Ecommerce Website Tutorial Using HTML CSS & JavaScript.
-- Completely For Beginners.
-- Multipage Ecommerce Website Project.
-- Best Beginner Friendly Free Course On YouTube.
-- Learn How to build amazing professional and responsive websites.
-- Learn the fundamentals of web design.
-- Modern CSS, including flexbox and CSS Grid for layout.
-- Modern CSS techniques to create stunning designs and effects.
-- How to use common components and layout patterns for professional website design and development.
-- Advanced responsive design using media queries.
-- And Many More.
+- **Home:** responsive navbar, hero section, product highlights and footer
+- **Shop:** product listing (`shop.html`)
+- **Single product:** product details (`sproduct.html`)
+- **Blog, About, Contact and Cart:** sections covered in the course
 
-## Sections
-- Part1: Responsive Home Page Design.
-- Part2: Shop Page & Single Product Page.
-- Part3: Blog Page.
-- Part4: About Page.
-- Part5: Contact Us.
-- Part6: Ecommerce Shopping Cart.
+## Course outline
 
-Here you will find all the images I'm using to create this responsive ecommerce website. In future image folder can update.
+The original course is split into six parts:
 
-Get the full source code from [here1](https://www.buymeacoffee.com/tech2etc/e/50932).
+1. Responsive home page design
+2. Shop page and single product page
+3. Blog page
+4. About page
+5. Contact us
+6. Ecommerce shopping cart
 
-Get the full source code from [here2](https://ko-fi.com/s/06e4db9e09).
+## Project structure
+
+```
+.
+├── index.html     # Home page
+├── shop.html      # Shop page
+├── sproduct.html  # Single product page
+├── style.css      # Styling
+├── script.js      # Front-end behaviour
+├── img/           # Banners, features, payment icons, people and product images
+└── README.md
+```
+
+## Run it locally
+
+No build step or dependencies are needed.
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KoriviYaswanth2005/Build-Deploy-Ecommerce-Web.git
+   cd Build-Deploy-Ecommerce-Web
+   ```
+2. Open `index.html` in a browser, or serve the folder with VS Code Live Server.
+
+## Customising
+
+- **Text and branding:** edit the navbar, hero and footer in `index.html`.
+- **Product images:** replace the files in `img/products/` and update the matching `<img>` tags.
+- **Styling:** change `style.css`.
+
+## Credits
+
+- Original course and starter project: **Tech2etc**, "Build and Deploy Ecommerce Website With HTML CSS JavaScript", free on YouTube.
+- Adapted and maintained by **Yaswanth Infotech**.
+
+The original author's full source-code downloads are not part of this repository.
+
+## Licence
+
+The original course materials are owned by their author. Confirm usage rights before publishing or using this site commercially. Changes made by Yaswanth Infotech are © Yaswanth Infotech. All rights reserved.
